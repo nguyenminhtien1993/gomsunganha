@@ -1,0 +1,23 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#6546
+    [34mall[39m: [
+      [34;4mApp\Models\News[39;24m {#6545
+        [34mid[39m: [35m19[39m,
+        [34mtitle[39m: "[32mtest[39m",
+        [34mslug[39m: "[32mtest[39m",
+        [34msummary[39m: "[32mghf[39m",
+        [34mcontent[39m: "[32mhfhfhh[39m",
+        [34mimage[39m: "[32m1777439697_ATS900-1.jpg[39m",
+        [34mcategory[39m: "[32mcommunity[39m",
+        [34mstatus[39m: "[32mpublished[39m",
+        [34mviews[39m: [35m1[39m,
+        [34mpublished_at[39m: "[32m2026-04-29 12:14:00[39m",
+        [34muser_id[39m: [35m1[39m,
+        [34mcreated_at[39m: "[32m2026-04-29 05:14:57[39m",
+        [34mupdated_at[39m: "[32m2026-04-29 14:58:54[39m",
+        [34mdeleted_at[39m: [36mnull[39m,
+        +[1mimage_url[22m: "[32mhttp://ceramic_project.test/storage/1777439697_ATS900-1.jpg[39m",
+        +[1mcategory_name[22m: "[32mCộng đồng[39m",
+      },
+    ],
+  }
+
